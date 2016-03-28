@@ -1,2 +1,9 @@
-##### /goj/ *all problem*
-##### /goj/1000 *id=1000 problem*
+
+*********
+@Author Taurus
+*********
+
+| Description        | method           | interface  |
+|---------------|---------------|-------|
+| problem列表页      | Get | /goj/ |
+| 单个problem页面      | Get      | /goj/:id |
